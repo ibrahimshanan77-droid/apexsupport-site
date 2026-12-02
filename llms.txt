@@ -5,7 +5,9 @@
 ## Pages
 - [Home, pricing and FAQ](https://apexsupport.co/): plans, 10-day free trial, how it works
 - [Outsourced customer support for Shopify stores](https://apexsupport.co/shopify-customer-support-outsourcing/): what a dedicated agent handles, pricing, FAQ
-- [Night-shift customer support for e-commerce](https://apexsupport.co/night-shift-ecommerce-support/): after-hours coverage for stores with overnight tickets
+- [Night-shift customer support for e-commerce](https://apexsupport.co/night-shift-ecommerce-support/): after-hours coverage and time-zone overlap for US, UK and Australian stores
+- [How much does outsourced customer support cost for a Shopify store?](https://apexsupport.co/outsourced-customer-support-cost-shopify/): pricing models and 2026 benchmark ranges, with sources
+- [How to set up overnight support in Gorgias or Zendesk](https://apexsupport.co/gorgias-zendesk-overnight-support-setup/): 7-step checklist
 
 ## Key facts
 - Plans: Starter 1 agent, 4-hour shift, $650/month; Standard 1 agent, 8-hour shift, $1,200/month; Extended 2 agents, 16 hours/day, $2,400/month. Coverage Monday to Saturday.
