@@ -54,3 +54,4 @@ table.cmp th{background:var(--soft);color:var(--navy)}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.92rem;margin-top:48px}
 footer .foot{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 footer a{color:var(--muted)}
+.article .final{text-align:center}.article .final h2{margin-top:0}.article .final p{margin:0 auto 22px;max-width:520px;text-align:center}
